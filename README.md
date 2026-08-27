@@ -30,3 +30,7 @@ The site is designed to deploy as a static GitHub Pages site from the `main` bra
 ## Disclaimer
 
 This is an independent study resource and is not affiliated with or endorsed by Anthropic.
+
+## Attribution
+
+Prepared by https://www.linkedin.com/in/mohit-tej-gowrabathuni-9abaa9354/ >> Gowrabathuni Mohit Tej
